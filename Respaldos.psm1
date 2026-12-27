@@ -79,9 +79,9 @@ function Remove-CloneFolder {
                 )
 
                 & robocopy @args 2>&1
-                $exitCode = $LASTEXITCODE
+                #$exitCode = $LASTEXITCODE
 
-                Write-Host "LASTEXITCODE = $LASTEXITCODE"
+                Write-Host "LASTEXITCODE = $LASTEXITCODE" -BackgroundColor Black -ForegroundColor Magenta
                 <#if (-not (Test-RobocopySuccess -ExitCode $exitCode)) {
                     throw "Robocopy falló. Código de salida: $exitCode"
                 }
