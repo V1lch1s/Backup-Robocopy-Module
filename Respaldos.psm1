@@ -81,12 +81,12 @@ function Remove-CloneFolder {
                 & robocopy @args 2>&1
                 $exitCode = $LASTEXITCODE
 
-                # Write-Host "LASTEXITCODE = $LASTEXITCODE"
-                if (-not (Test-RobocopySuccess -ExitCode $exitCode)) {
+                Write-Host "LASTEXITCODE = $LASTEXITCODE"
+                <#if (-not (Test-RobocopySuccess -ExitCode $exitCode)) {
                     throw "Robocopy falló. Código de salida: $exitCode"
                 }
 
-                return $true
+                return $true#>
             }
             catch {
                 throw "Error al clonar la carpeta. Detalle: $($_.Exception.Message)"
